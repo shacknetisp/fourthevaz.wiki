@@ -4,7 +4,6 @@
  + bf
  + replies
  + log
- + jokes
  + conversions
  + clanlist
  + ison
