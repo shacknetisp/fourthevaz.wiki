@@ -1,3 +1,3 @@
-### This Wiki is for the re-design branch.
+### This wiki is for the re-design branch.
 * [[User Level Recommendations]]
 * [[Todo]]
