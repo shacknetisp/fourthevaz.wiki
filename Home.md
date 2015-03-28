@@ -1,3 +1,3 @@
 ### This wiki is for the re-design branch.
-* [[User Level Recommendations]]
+* [[User Rights Levels]]
 * [[Todo]]
