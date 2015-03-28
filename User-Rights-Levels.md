@@ -1,5 +1,9 @@
 ### Setting
-Rights are handled with the [Rights](shacknetisp/fourthevaz/modules/core/rights.py) module.<br>
+Rights are handled with the Rights module.<br>
+By default users have at least: <br>
+* New User: 0
+* Channel Voice: 25
+* Channel Operator: 50
 ### Recommendations
 These are for the Default and Core modulesets.<br>
 * 0: New User
