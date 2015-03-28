@@ -1,4 +1,4 @@
 ### This wiki is for the re-design branch.
-* [[User Levels|User Levels and Rights]]
+* [[User Levels and Rights|User Levels]]
 * [[Server Configuration File]]
-* [[Hooks]]
+* [[Developing Modules]]
