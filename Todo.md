@@ -3,8 +3,6 @@
  + timec
  + bf
  + replies
- + log
  + conversions
  + clanlist
  + ison
- + auth
