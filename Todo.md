@@ -8,4 +8,3 @@
  + clanlist
  + ison
  + auth
-* URL Shortener: <code>sendmsg whatever(requests.get("http://v.gd/create.php?format=simple&url=" + input ).text)</code>
