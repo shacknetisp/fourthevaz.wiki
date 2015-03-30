@@ -3,3 +3,4 @@ An example module can be found at examples/module.py<br>
 ## Base
 * recv: IRC message recieved
 * joined: Joined Server
+* join/part/quit: IRC Events of the same name
