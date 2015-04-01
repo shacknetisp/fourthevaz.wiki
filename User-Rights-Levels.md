@@ -8,7 +8,6 @@ By default users have at least: <br>
 These are for the Default and Core modulesets.<br>
 * 0: New User
 * 1-24: Regular User
- * 10+: Moderator Ignoring
 * 25-49: Advanced User
 * 50-74: Channel Owner
 * 75-99: Administrator
