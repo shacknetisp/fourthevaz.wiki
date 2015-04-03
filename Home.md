@@ -1,4 +1,5 @@
 * [[Initial Setup]]
+* [[Common Commands]]
 * [[User Levels and Rights|User Rights Levels]]
 * [[Server Configuration File]]
 * [[Developing Modules]]
