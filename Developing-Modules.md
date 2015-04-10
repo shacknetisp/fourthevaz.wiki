@@ -22,5 +22,5 @@ An example module can be found at examples/module.py<br>
 ])`
 
 ## Aliases
-`m.add_alias(<name>, <content>)`
-`m.add_aliases({<name>: <content>, <name>: <content>})`
+`m.add_alias(<name>, <content>)`<br>
+`m.add_aliases({<name>: <content>, <name>: <content>})`<br>
