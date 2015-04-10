@@ -1,5 +1,3 @@
-* [[Initial Setup]]
-* [[Common Commands]]
-* [[User Levels and Rights|User Rights Levels]]
-* [[Server Configuration File]]
-* [[Developing Modules]]
+**Fourth Evaz** is an extensible, general-purpose IRC bot.<br>
+[[Quick Start|Initial Setup]]<br>
+[[Red Eclipse|http://redeclipse.net]] server relays can use this bot if enabled.<br>
