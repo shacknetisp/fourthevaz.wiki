@@ -9,5 +9,6 @@ In the table (_number_) means the level required to use this command.<br>
 |`alias -delete <name> (25)`|Delete an alias.|
 |`alias <name>`|Get the content of an alias.|
 |`list [<module>]`|Get a list of modules, or commands in a module if specified.|
+|`commands`|Get a list of all commands.|
 |`more`|Get the next message in your queue.|
 
