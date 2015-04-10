@@ -3,9 +3,14 @@
 * Administrating
  * [[Alias Content]]
  * [[Access Format]]
+ * [[User Rights Levels]]
 
 ## Configuration
 * [[Initial Setup]]
+* [[Server Configuration File]]
 
 ## Development
 * [[Developing Modules]]
+* [[Importing Modules]]
+* [[IRC Objects]]
+* [[Module Directories]]
