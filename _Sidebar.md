@@ -1,4 +1,4 @@
-# [[Home]]
+**[[Home]]**
 ## Usage
 * [[Common Commands]]
 * Administrating
