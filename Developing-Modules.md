@@ -1,4 +1,5 @@
 An example module can be found at examples/module.py<br>
+[[IRC Objects]]<br>
 # Hooks
 ## Base
 
