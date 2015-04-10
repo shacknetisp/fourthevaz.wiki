@@ -1,1 +1,1 @@
-[[Common Commands]] -- [[Access Format]] -- [[Initial Setup]]
+Fourth Evaz: A General-Purpose IRC bot.
