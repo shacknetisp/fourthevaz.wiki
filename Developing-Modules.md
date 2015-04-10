@@ -2,7 +2,7 @@ An example module can be found at examples/module.py<br>
 
 * [[IRC Objects]]
 * [[Module Directories]]
-* [[Module Design]]
+* [[Importing Modules]]
 
 # Hooks
 ## Base
