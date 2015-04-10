@@ -1,1 +1,0 @@
-Fourth Evaz: A General-Purpose IRC bot.
