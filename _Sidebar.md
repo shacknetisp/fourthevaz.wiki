@@ -1,9 +1,9 @@
 ## Usage
- [[Common Commands]]
- ### Administrating
-  [[Alias Content]]
-  [[Access Format]]
+* [[Common Commands]]
+* Administrating
+ * [[Alias Content]]
+ * [[Access Format]]
 ## Configuration
-[[Initial Setup]]
+* [[Initial Setup]]
 ## Development
-[[Developing Modules]]
+* [[Developing Modules]]
