@@ -20,3 +20,7 @@ An example module can be found at examples/module.py<br>
 '-arg2=string::Key-value argument.',
 'arg1::First argument.',
 ])`
+
+## Aliases
+`m.add_alias(<name>, <content>)`
+`m.add_aliases({<name>: <content>, <name>: <content>})`
