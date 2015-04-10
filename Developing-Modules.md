@@ -4,12 +4,12 @@ An example module can be found at examples/module.py<br>
 * [[Module Directories]]
 * [[Importing Modules]]
 
-# Hooks
-## Base
+## Base Hooks
 
 * recv: IRC message recieved
 * joined: Joined Server
 * join/part/quit: IRC Events of the same name
+* ctcp.{version/time/ping/etc...}: CTCP Events.
 
 ## Commands
 * Long commands are detailed in the example.
