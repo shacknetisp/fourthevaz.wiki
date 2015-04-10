@@ -7,5 +7,9 @@ An example module can be found at examples/module.py<br>
 * join/part/quit: IRC Events of the same name
 
 ## Commands
-* Commands are detailed in the example
+* Long commands are detailed in the example.
 * Use `Module.add_command_alias("aliasname", "actualname")` to add an alias for a command.
+
+### Short Commands
+`Module.add_short_command(function, 'command::Help text of the command.', [
+])`
