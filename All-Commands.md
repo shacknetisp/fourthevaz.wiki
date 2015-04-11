@@ -87,7 +87,7 @@
 |*redeclipse.*`addreserver <nick> <address>`|`Add a nick to the servers list.`|
 |*redeclipse.*`listreservers `|`Show server list.`|
 |*redeclipse.*`removereserver <nick>`|`Removes a nick from the servers list.`|
-|*redflare.*`enableredflare <enable?>`|`Enable redflare in a channel.`|
+|*redflare.*`enableredflare <enable?> [<channel>]`|`Enable redflare in a channel.`|
 |*redflare.*`redflare <url> [-stats] [-lastseen] [-noservers] [-servers] [-{playerstats/serverstats}] [<search...>]`|`Search players on a RedFlare.`|
 |*redflare.*`redflares [-add] [-remove] <url...>`|`Manage redflares to get statistics from.`|
 |*reloader.*`reinit `|`Reload all possible files.`|
