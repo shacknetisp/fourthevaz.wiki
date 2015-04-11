@@ -58,6 +58,7 @@
 |*jokes.*`joketopics `|`View joke topics.`|
 |*jokes.*`remove [-force] [<joke...>]`|`Remove a joke.`|
 |`kickban`|`absorb "Attempted to kickban $1" <kick $1 $*><ban $1>`|
+|*linkparser.*`title [<url>]`|`Get the title of a URL.`|
 |*list.*`aliases `|`Display all aliases.`|
 |*list.*`commands `|`Display all commands.`|
 |*list.*`list [<modules>]`|`Display a command/module list..`|
