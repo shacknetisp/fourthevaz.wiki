@@ -2,6 +2,7 @@
 --------
 ## Usage
 * [[Common Commands]]
+* [[All Commands]]
 * Administrating
  * [[Alias Content]]
  * [[Access Format]]
