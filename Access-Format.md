@@ -7,6 +7,6 @@ Change 'default' to the settings entry in servers.py, and yourself==yourauth to 
 `{'default': {'yourself==yourauth': ['owner']}}`
 ## Channels
 The string can also be a **#channel** for channel rights.
-## [[Red Eclipse]] with reservers
+## [[Red Eclipse]] with *redeclipse*
 The *redeclipse* module uses the Nickserv Authname field as a the Red Eclipse authname, prefixed with `:`<br>
 Example: `angeles==:quin`
