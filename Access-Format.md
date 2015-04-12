@@ -5,6 +5,8 @@ Any number of colons can be contained in the Nick field (useful for modules such
 This is a basic access.py file:<br>
 Change 'default' to the settings entry in servers.py, and yourself==yourauth to your access string.<br>
 `{'default': {'yourself==yourauth': ['owner']}}`
+## Channels
+The string can also be a **#channel** for channel rights.
 ## [[Red Eclipse]] with reservers
 The *redeclipse* module uses the Nickserv Authname field as a the Red Eclipse authname, prefixed with `:`<br>
 Example: `angeles==:quin`
