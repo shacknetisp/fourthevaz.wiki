@@ -10,14 +10,12 @@
 |*calc.*`eq <a> <b>`|`Return if <a> == <b>.`|
 |*calc.*`gt <a> <b>`|`Return if <a> > <b>.`|
 |*calc.*`lt <a> <b>`|`Return if <a> < <b>.`|
-|*channels.*`enablebot <enable?> [<channel>]`|`Enable bot functions in a channel. A disabled bot will only log.`|
-|*channels.*`enablemodule <module> <enable?> [<channel>]`|`Enable or disable a module's commands in a channel.`|
 |*channels.*`join <channel>`|`Join channel.`|
 |*channels.*`part [<channel>]`|`Part channel.`|
-|*chatbot.*`c [-fix] [-count] <args...>`<br>*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`talk [-fix] [-count] <args...>`|`Talk to the bot.`|
+|*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`talk [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`|`Talk to the bot.`|
 |*conversions.*`convert <amount> <from> <to>`|`Convert units.`|
 |*conversions.*`money <amount> <from> <to>`|`Convert currency.`|
-|*define.*`d <words...>`<br>*define.*`define <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
+|*define.*`define <words...>`<br>*define.*`d <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
 |*define.*`ud <words...>`<br>*define.*`urbandictionary <words...>`|`Get a dictionary definitionfrom http://urbandictionary.com`|
 |*echo.*`absorb <return> <text...>`|`Absorb text.`|
 |*echo.*`bold <text...>`|`Echo bold text.`|
@@ -87,10 +85,11 @@
 |*reloader.*`reinit `|`Reload all possible files.`|
 |*reloader.*`reload <modules>`|`Reload a comma seperated list of modules.`|
 |*reloader.*`reloadall `|`Reload all possible modules.`|
-|*rights.*`accesslists `|`Show the access lists.`|
-|*rights.*`getrights [-onlyvalue] [<user>] [<accesslist>]`|`Get user rights.`|
-|*rights.*`getusers <search> [<accesslist>]`|`Get a list of users matching a "regex".`|
-|*rights.*`setrights <user> <level> [<accesslist>]`|`Set user rights.`|
+|*rights.*`addright <user> <right>`|`Add a user right.`|
+|*rights.*`delright <user> <right>`|`Delete a user right.`|
+|*rights.*`getrights [<user>]`|`Get user rights.`|
+|*rights.*`getusers <search>`|`Get a list of users matching a "regex".`|
+|*rights.*`listrights `|`Get a list of all rights.`|
 |*sayings.*`add <saying...>`|`Add a saying to the database.`|
 |*sayings.*`remove [-force] [<saying...>]`|`Remove a saying.`|
 |*sayings.*`saying [-add] [-remove] [-force] [<saying...>]`|`Get a random saying.`|
@@ -98,13 +97,13 @@
 |*suggest.*`setsuggestkey [<key>]`|`Set the API Key for suggest.`|
 |*suggest.*`suggest [-results=<number>] <things you like...>`|`A command to get recommendations from tastekid.com`|
 |*time.*`findzone [<search>]`|`Get a list of timezones.`|
-|*time.*`time <zone/ip> [<utc>]`<br>*time.*`gettime <zone/ip> [<utc>]`|`Get time.`|
+|*time.*`gettime <zone/ip> [<utc>]`<br>*time.*`time <zone/ip> [<utc>]`|`Get time.`|
 |*tips.*`add <tip...>`|`Add a tip to the database.`|
 |*tips.*`remove [-force] [<tip...>]`|`Remove a tip.`|
 |*tips.*`tip [-add] [-remove] [-force] [<tip...>]`|`Get a random tip.`|
 |*tips.*`tiptopics `|`View tip topics.`|
 |*translate.*`translate [-from=<language>] [-to=<language>] <words...>`|`Get translations.`|
-|*urlshortener.*`urlshorten <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`short <url> [<ending>]`|`Shorten a URL.`|
+|*urlshortener.*`short <url> [<ending>]`<br>*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`urlshorten <url> [<ending>]`|`Shorten a URL.`|
 |*weather.*`weather [-imp] <location/IP...>`|`Get weather results.`|
-|*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`w <page...>`<br>*wikipedia.*`wiki <page...>`|`Get a definition from http://en.wikipedia.org/`|
+|*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`wiki <page...>`<br>*wikipedia.*`w <page...>`|`Get a definition from http://en.wikipedia.org/`|
 |`xor`|`not <eq <not $#> <not $#>>`|
