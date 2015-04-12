@@ -11,4 +11,4 @@ Common rights:<br>
 |`owner`|Do anything, anywhere.|
 |`normal`|Use functions such as `quote` and `chatbot`.|
 |`#channel,op`|Operate on channel functions.|
-|`#channel,voice`|More tolerance in `moderator`.|
+|`#channel,voice`|More tolerance in `moderator` as well as other benefits.|
