@@ -4,7 +4,7 @@ In the table (_number_) means the level required to use this command.<br>
 |Command|Help|
 |---|---|
 |`getright [<user>]`|User is specified using the [[Access Format]], defaults to the caller.|
-|`setright <user> <rights>`|User follows the [[Access Format]], rights are detailed [[here|User Rights]]|
+|`addright <user> <rights>`|User follows the [[Access Format]], rights are detailed [[here|User Rights]]|
 |`delright <user> <rights>`|User follows the [[Access Format]], rights are detailed [[here|User Rights]]|
 |`alias -set <scope> <name> <content...> (25)`|The scope is either *server* or *channel*, the name is self-explanatory, and the content follows the [[Alias Content]] rules.|
 |`alias -delete <name> (25)`|Delete an alias.|
