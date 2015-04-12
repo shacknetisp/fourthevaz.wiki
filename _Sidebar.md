@@ -6,7 +6,7 @@
 * Administrating
  * [[Alias Content]]
  * [[Access Format]]
- * [[User Rights Levels]]
+ * [[User Rights]]
  * [[Red Eclipse]]
 
 ## Configuration
