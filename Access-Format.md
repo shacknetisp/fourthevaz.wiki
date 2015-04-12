@@ -4,7 +4,7 @@ Example: `useraltnick=~user@my/nice/host/mask=user`<br>
 Any number of colons can be contained in the Nick field (useful for modules such as ltnservers).<br>
 This is a basic access.py file:<br>
 Change 'default' to the first access entry in servers.py, and yourself==yourauth to your access string.<br>
-`{'default': {'yourself==yourauth': 100}}`
+`{'default': {'yourself==yourauth': ['owner']}}`
 ## [[Red Eclipse]] with reservers
 The *redeclipse* module uses the Nickserv Authname field as a the Red Eclipse authname, prefixed with `:`<br>
 Example: `angeles==:quin`
