@@ -4,7 +4,7 @@ Example: `useraltnick=~user@my/nice/host/mask=user`<br>
 Any number of equal signs can be contained in the Nick field (useful for modules such as *redeclipse*).<br>
 This is a basic access.py file:<br>
 Change 'default' to the settings entry in servers.py, and yourself==yourauth to your access string.<br>
-`{'default': {'yourself==yourauth': ['owner']}}`
+`{'default': {'yourself==yourauth': {'owner': True}}}`
 ## Channels
 The string can also be a **#channel** for channel rights.
 ## [[Red Eclipse]] with *redeclipse*
