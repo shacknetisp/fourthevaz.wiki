@@ -2,12 +2,14 @@
 --------
 ## Usage
 * [[Common Commands]]
-* [[All Commands]]
 * Administrating
  * [[Alias Content]]
  * [[Access Format]]
  * [[User Rights]]
  * [[Red Eclipse]]
+* Lists
+ * [[All Modules]]
+ * [[All Commands]]
 
 ## Configuration
 * [[Initial Setup]]
