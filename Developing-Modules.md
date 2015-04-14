@@ -21,17 +21,4 @@ See the [[API]] for information about the arguments.
 |whois.done|(<server:Server>, <nick:str>, <whois:dict>)|Called upon a finished WHOIS query. <whois> is a [[whois]] dict.|
 
 
-## Commands
-* Long commands are detailed in the example.
-* Use `Module.add_command_alias("aliasname", "actualname")` to add an alias for a command.
-
-### Short Commands
-`Module.add_short_command(function, 'command::Help text of the command.', [
-'-arg2=string::Key-value argument.',
-'arg1::First argument.',
-], ['requiredright1', 'requiredright2'])`
-
-## Aliases
-`m.add_alias(<name>, <content>)`<br>
-`m.add_aliases({<name>: <content>,
-<name>: <content>})`<br>
+## [configs.module.Module Documentation](http://shacknetisp.github.io/fourthevaz-documentation/fourthevaz.configs.module.Module-class.html)
