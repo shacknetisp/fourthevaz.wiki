@@ -19,6 +19,6 @@
 
 |Name|Arguments:Return|Description|
 |----|----|----|
-|do_base_hook|(name, *args, **kwargs)|Run a base hook.|
+|do_base_hook|`(name, *args, **kwargs)`|Run a base hook.|
 |db||Persistent dictionary.|
 |state||Temporary dictionary.|
