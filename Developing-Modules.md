@@ -5,11 +5,13 @@ An example module can be found at examples/module.py<br>
 * [[Importing Modules]]
 
 ## Base Hooks
+See the [[API]] for information about the arguments.
 
-* recv: IRC message recieved
-* joined: Joined Server
-* join/part/quit: IRC Events of the same name
-* ctcp.{version/time/ping/etc...}: CTCP Events.
+|Name|Args (name:type)|Information|
+|----|----|----|
+|recv|(<fp:FullParse>)|Called upon a message from the IRC server or a DCC connection.|
+|prerecv|(<fp:FullParse>)|Exactly the same as 'recv', but called earlier (for logging).|
+|ctcp.{[[CTCP]]}|<fp:FullParse>|Called upon receipt of a CTCP message. `fp.ctcptext` will be defined.|
 
 ## Commands
 * Long commands are detailed in the example.
