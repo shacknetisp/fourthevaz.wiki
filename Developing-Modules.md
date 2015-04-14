@@ -18,7 +18,7 @@ See the [[API]] for information about the arguments.
 |nick|(<fp:FullParse>, <channels:list>)|Called upon a nick change, <channels> is a list of channels the changer is currently in.|
 |output|(<fp:FullParse>, <target:str>, <message:str>)|Called upon a sent chat message.|
 |quit|(<fp:FullParse>, <channels:list>)|Called upon a QUIT message., <channels> is a list of channels the quitter was in.|
-|whois.done|(<server:Server>, <nick:str>, <whois:[[whois]] dict>)|Called upon a finished WHOIS query.|
+|whois.done|(<server:Server>, <nick:str>, <whois:dict>)|Called upon a finished WHOIS query. <whois> is a [[whois]] dict.|
 
 
 ## Commands
