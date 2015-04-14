@@ -11,7 +11,15 @@ See the [[API]] for information about the arguments.
 |----|----|----|
 |recv|(<fp:FullParse>)|Called upon a message from the IRC server or a DCC connection.|
 |prerecv|(<fp:FullParse>)|Exactly the same as 'recv', but called earlier (for logging).|
-|ctcp.{[[CTCP]]}|<fp:FullParse>|Called upon receipt of a CTCP message. `fp.ctcptext` will be defined.|
+|ctcp.{[[CTCP]]}|(<fp:FullParse>)|Called upon receipt of a CTCP message. `fp.ctcptext` will be defined.|
+|commands.ignore|(<fp:FullParse>, <o:dict>)|If the hook sets `o['ignore']` to True, the commands module will ignore that fp object.|
+|external|(<fp:FullParse>, <o:dict>)|If the hook sets `o['external']` to True, `fp.isexternal` will be True. Example: [[Red Eclipse]].|
+|joined|(<server:Server>)|Called when the server has finished connecting.|
+|nick|(<fp:FullParse>, <channels:list>)|Called upon a nick change, <channels> is a list of channels the changer is currently in.|
+|output|(<fp:FullParse>, <target:str>, <message:str>)|Called upon a sent chat message.|
+|quit|(<fp:FullParse>, <channels:list>)|Called upon a QUIT message., <channels> is a list of channels the quitter was in.|
+|whois.done|(<server:Server>, <nick:str>, <whois:[[whois]] dict>)|Called upon a finished WHOIS query.|
+
 
 ## Commands
 * Long commands are detailed in the example.
