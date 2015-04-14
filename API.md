@@ -7,7 +7,10 @@
 |----|----|----|
 |replypriv|(message, command="NOTICE")|Reply in a private message.|
 |user||Nick, use this unless you are dealing directly with IRC.|
-|external|():bool|Returns if it is not possible to private message. (Running in Red Eclipse, etc...)|
+|hasright|(right)|Returns if the user has the specified right.|
+|haschannelright|(right)|Returns if the user has the specified channel right.|
+|channelhasright|(right)|Returns if the channel has the specified right.|
+|external|():bool|Returns if it is not possible to private message. (Running in [[Red Eclipse]], etc...)|
 
 ### Splitparse
 
