@@ -16,7 +16,7 @@
 * [[Server Configuration File]]
 
 ## Development
+* [[API]]
 * [[Developing Modules]]
 * [[Importing Modules]]
-* [[IRC Objects]]
 * [[Module Directories]]
