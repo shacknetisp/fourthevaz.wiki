@@ -1,4 +1,4 @@
-* [[Hooks|Developing Modules]]
+* [[Registrable Hooks|Developing Modules]]
 
 ## Fullparse
 
