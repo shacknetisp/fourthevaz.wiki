@@ -12,7 +12,7 @@
 |*calc.*`lt <a> <b>`|`Return if <a> < <b>.`|
 |*channels.*`join <channel>`|`Join channel.`|
 |*channels.*`part [<channel>]`|`Part channel.`|
-|*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`<br>*chatbot.*`talk [-fix] [-count] <args...>`|`Talk to the bot.`|
+|*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`talk [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`|`Talk to the bot.`|
 |*conversions.*`convert <amount> <from> <to>`|`Convert units.`|
 |*conversions.*`money <amount> <from> <to>`|`Convert currency.`|
 |*define.*`d <words...>`<br>*define.*`define <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
@@ -30,7 +30,7 @@
 |*evazlang.*`if <value> <then> <else>`|`If <value> then <then> else <else>.`|
 |*evazlang.*`not <a>`|`Return not <a>`|
 |*evazlang.*`or <a> <b>`|`Return if <a> or <b>`|
-|*evazlang.*`wc <words...>`<br>*evazlang.*`wordcount <words...>`|`Get a count of words.`|
+|*evazlang.*`wordcount <words...>`<br>*evazlang.*`wc <words...>`|`Get a count of words.`|
 |*faq.*`add <faq...>`|`Add a faq to the database.`|
 |*faq.*`faq [-add] [-remove] [-force] [<faq...>]`|`Get a single faq.`|
 |*faq.*`faqtopics `|`View faq topics.`|
@@ -40,7 +40,7 @@
 |*geoip.*`geoip <ip> [<lookup>]`|`Get IP Information.`|
 |`geoipnick`|`geoip <whois $# host> $*`|
 |`give`|`echo $#: <*$*>`|
-|*google.*`g [-{num,n}=<number>] <page...>`<br>*google.*`google [-{num,n}=<number>] <page...>`|`Get Google results.`|
+|*google.*`google [-{num,n}=<number>] <page...>`<br>*google.*`g [-{num,n}=<number>] <page...>`|`Get Google results.`|
 |*help.*`help <command> [<option>]`|`Display help for a command.`|
 |*help.*`modhelp <module>`|`Display help for a module.`|
 |*info.*`gitver [-nolink]`|`Git version.`|
@@ -87,12 +87,11 @@
 |*reloader.*`reinit `|`Reload all possible files.`|
 |*reloader.*`reload <modules>`|`Reload a comma seperated list of modules.`|
 |*reloader.*`reloadall `|`Reload all possible modules.`|
+|*rights.*`addrights <user> <rights...>`<br>*rights.*`setrights <user> <rights...>`|`Add user rights.`|
 |*rights.*`delrights <user> <rights...>`<br>*rights.*`removerights <user> <rights...>`|`Delete user rights.`|
 |*rights.*`getrights [<user>]`|`Get user rights.`|
 |*rights.*`getusers <search>`|`Get a list of users matching a "regex".`|
 |*rights.*`listrights `|`Get a list of all rights.`|
-|*rights.*`setrights <user> <rights...>`<br>*rights.*`addrights <user> <rights...>`|`Add user rights.`|
-|*rights.*`whoami `|`Get your whois information.`|
 |*sayings.*`add <saying...>`|`Add a saying to the database.`|
 |*sayings.*`remove [-force] [<saying...>]`|`Remove a saying.`|
 |*sayings.*`saying [-add] [-remove] [-force] [<saying...>]`|`Get a random saying.`|
@@ -106,7 +105,8 @@
 |*tips.*`tip [-add] [-remove] [-force] [<tip...>]`|`Get a random tip.`|
 |*tips.*`tiptopics `|`View tip topics.`|
 |*translate.*`translate [-from=<language>] [-to=<language>] <words...>`|`Get translations.`|
-|*urlshortener.*`short <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`urlshorten <url> [<ending>]`|`Shorten a URL.`|
+|*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`short <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`urlshorten <url> [<ending>]`|`Shorten a URL.`|
 |*weather.*`weather [-imp] <location/IP...>`|`Get weather results.`|
-|*wikipedia.*`wiki <page...>`<br>*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`w <page...>`|`Get a definition from http://en.wikipedia.org/`|
+|`whoami`|`if ${caller_external} "echo You are not calling from IRC." "whois ${caller_nick}"`|
+|*wikipedia.*`w <page...>`<br>*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`wiki <page...>`|`Get a definition from http://en.wikipedia.org/`|
 |`xor`|`not <eq <not $#> <not $#>>`|
