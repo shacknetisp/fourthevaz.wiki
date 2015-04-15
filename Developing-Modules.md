@@ -17,11 +17,11 @@ See the [[API]] for information about the arguments.
 |joined|(<server:Server>)|Called when the server has finished connecting.|
 |nick|(<fp:FullParse>, <channels:list>)|Called upon a nick change, <channels> is a list of channels the changer is currently in.|
 |output|(<fp:FullParse>, <target:str>, <message:str>)|Called upon a sent chat message.|
-|quit|(<fp:FullParse>, <channels:list>)|Called upon a QUIT message., <channels> is a list of channels the quitter was in.|
+|quit|(<fp:FullParse>, <channels:list>)|Called upon a QUIT message., `channels` is a list of channels the quitter was in.|
 |whois.done|(<server:Server>, <nick:str>, <whois:dict>)|Called upon a finished WHOIS query. <whois> is a [[whois]] dict.|
-|dcc.connected|(<server:Server>, <fp:FullParse>)|Called upon a dcc connection opening, fp contains a "fake" DCCCONNECT command: `:nick!~ident@host DCCCONNECT`|
-|alias.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an aliases environment, environment is stored in o.|
-|ext.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an [[Executable Script|Executable Scripts]] environment, environment is stored in o.|
+|dcc.connected|(<server:Server>, <fp:FullParse>)|Called upon a dcc connection opening, `fp` contains a "fake" DCCCONNECT command: `:nick!~ident@host DCCCONNECT`|
+|alias.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an aliases environment, environment is stored in `o`.|
+|ext.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an [[Executable Script|Executable Scripts]] environment, environment is stored in `o`.|
 
 
 ## [configs.module.Module Documentation](http://shacknetisp.github.io/fourthevaz-documentation/fourthevaz.configs.module.Module-class.html)
