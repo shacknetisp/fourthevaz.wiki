@@ -12,10 +12,10 @@
 |*calc.*`lt <a> <b>`|`Return if <a> < <b>.`|
 |*channels.*`join <channel>`|`Join channel.`|
 |*channels.*`part [<channel>]`|`Part channel.`|
-|*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`<br>*chatbot.*`talk [-fix] [-count] <args...>`|`Talk to the bot.`|
+|*chatbot.*`talk [-fix] [-count] <args...>`<br>*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`|`Talk to the bot.`|
 |*conversions.*`convert <amount> <from> <to>`|`Convert units.`|
 |*conversions.*`money <amount> <from> <to>`|`Convert currency.`|
-|*define.*`d <words...>`<br>*define.*`define <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
+|*define.*`define <words...>`<br>*define.*`d <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
 |*define.*`ud <words...>`<br>*define.*`urbandictionary <words...>`|`Get a dictionary definitionfrom http://urbandictionary.com`|
 |*echo.*`absorb <return> <text...>`|`Absorb text.`|
 |*echo.*`bold <text...>`|`Echo bold text.`|
@@ -40,7 +40,7 @@
 |*geoip.*`geoip <ip> [<lookup>]`|`Get IP Information.`|
 |`geoipnick`|`geoip <whois $# host> $*`|
 |`give`|`echo $#: <*$*>`|
-|*google.*`google [-{num,n}=<number>] <page...>`<br>*google.*`g [-{num,n}=<number>] <page...>`|`Get Google results.`|
+|*google.*`g [-{num,n}=<number>] <page...>`<br>*google.*`google [-{num,n}=<number>] <page...>`|`Get Google results.`|
 |*help.*`help <command> [<option>]`|`Display help for a command.`|
 |*help.*`modhelp <module>`|`Display help for a module.`|
 |*info.*`gitver [-nolink]`|`Git version.`|
@@ -48,7 +48,7 @@
 |*info.*`source `|`Get link to source.`|
 |*info.*`version `|`Get version info.`|
 |*ircusers.*`authme `|`Force a WHOIS on yourself.`|
-|*ircusers.*`lastactive [-chat] <nick>`<br>*ircusers.*`lastseen [-chat] <nick>`|`Find when the nick was last active.`|
+|*ircusers.*`lastseen [-chat] <nick>`<br>*ircusers.*`lastactive [-chat] <nick>`|`Find when the nick was last active.`|
 |*ircusers.*`names [<channel>]`|`Get NAMES information.`|
 |*ircusers.*`whois <user> [<info>]`|`Get WHOIS information.`|
 |*jokes.*`add <joke...>`|`Add a joke to the database.`|
@@ -66,6 +66,7 @@
 |*moderator.*`kick <nick> [<msg>]`|`Kick a nick from the channel.`|
 |*modop.*`add <modules>`|`Add modules.`|
 |*modop.*`remove <modules>`|`Remove modules.`|
+|*more.*`clearmore `|`Clear next messages.`|
 |*more.*`more `|`Get next messages.`|
 |`nand`|`not <and $# $#>`|
 |*nickserv.*`nickserv <action...>`|`Interact with NickServ, replace %pass% with the password.`|
@@ -104,7 +105,7 @@
 |*tips.*`tip [-add] [-remove] [-force] [<tip...>]`|`Get a random tip.`|
 |*tips.*`tiptopics `|`View tip topics.`|
 |*translate.*`translate [-from=<language>] [-to=<language>] <words...>`|`Get translations.`|
-|*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`urlshorten <url> [<ending>]`<br>*urlshortener.*`short <url> [<ending>]`|`Shorten a URL.`|
+|*urlshortener.*`urlshorten <url> [<ending>]`<br>*urlshortener.*`short <url> [<ending>]`<br>*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`|`Shorten a URL.`|
 |*weather.*`weather [-imp] <location/IP...>`|`Get weather results.`|
-|*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`w <page...>`<br>*wikipedia.*`wiki <page...>`|`Get a definition from http://en.wikipedia.org/`|
+|*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`wiki <page...>`<br>*wikipedia.*`w <page...>`|`Get a definition from http://en.wikipedia.org/`|
 |`xor`|`not <eq <not $#> <not $#>>`|
