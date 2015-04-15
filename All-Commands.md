@@ -12,10 +12,10 @@
 |*calc.*`lt <a> <b>`|`Return if <a> < <b>.`|
 |*channels.*`join <channel>`|`Join channel.`|
 |*channels.*`part [<channel>]`|`Part channel.`|
-|*chatbot.*`talk [-fix] [-count] <args...>`<br>*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`|`Talk to the bot.`|
+|*chatbot.*`chatbot [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`<br>*chatbot.*`talk [-fix] [-count] <args...>`|`Talk to the bot.`|
 |*conversions.*`convert <amount> <from> <to>`|`Convert units.`|
 |*conversions.*`money <amount> <from> <to>`|`Convert currency.`|
-|*define.*`define <words...>`<br>*define.*`d <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
+|*define.*`d <words...>`<br>*define.*`define <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
 |*define.*`ud <words...>`<br>*define.*`urbandictionary <words...>`|`Get a dictionary definitionfrom http://urbandictionary.com`|
 |*echo.*`absorb <return> <text...>`|`Absorb text.`|
 |*echo.*`bold <text...>`|`Echo bold text.`|
@@ -30,7 +30,7 @@
 |*evazlang.*`if <value> <then> <else>`|`If <value> then <then> else <else>.`|
 |*evazlang.*`not <a>`|`Return not <a>`|
 |*evazlang.*`or <a> <b>`|`Return if <a> or <b>`|
-|*evazlang.*`wordcount <words...>`<br>*evazlang.*`wc <words...>`|`Get a count of words.`|
+|*evazlang.*`wc <words...>`<br>*evazlang.*`wordcount <words...>`|`Get a count of words.`|
 |*faq.*`add <faq...>`|`Add a faq to the database.`|
 |*faq.*`faq [-add] [-remove] [-force] [<faq...>]`|`Get a single faq.`|
 |*faq.*`faqtopics `|`View faq topics.`|
@@ -48,7 +48,7 @@
 |*info.*`source `|`Get link to source.`|
 |*info.*`version `|`Get version info.`|
 |*ircusers.*`authme `|`Force a WHOIS on yourself.`|
-|*ircusers.*`lastseen [-chat] <nick>`<br>*ircusers.*`lastactive [-chat] <nick>`|`Find when the nick was last active.`|
+|*ircusers.*`lastactive [-chat] <nick>`<br>*ircusers.*`lastseen [-chat] <nick>`|`Find when the nick was last active.`|
 |*ircusers.*`names [<channel>]`|`Get NAMES information.`|
 |*ircusers.*`whois <user> [<info>]`|`Get WHOIS information.`|
 |*jokes.*`add <joke...>`|`Add a joke to the database.`|
@@ -92,6 +92,7 @@
 |*rights.*`getusers <search>`|`Get a list of users matching a "regex".`|
 |*rights.*`listrights `|`Get a list of all rights.`|
 |*rights.*`setrights <user> <rights...>`<br>*rights.*`addrights <user> <rights...>`|`Add user rights.`|
+|*rights.*`whoami `|`Get your whois information.`|
 |*sayings.*`add <saying...>`|`Add a saying to the database.`|
 |*sayings.*`remove [-force] [<saying...>]`|`Remove a saying.`|
 |*sayings.*`saying [-add] [-remove] [-force] [<saying...>]`|`Get a random saying.`|
@@ -105,7 +106,7 @@
 |*tips.*`tip [-add] [-remove] [-force] [<tip...>]`|`Get a random tip.`|
 |*tips.*`tiptopics `|`View tip topics.`|
 |*translate.*`translate [-from=<language>] [-to=<language>] <words...>`|`Get translations.`|
-|*urlshortener.*`urlshorten <url> [<ending>]`<br>*urlshortener.*`short <url> [<ending>]`<br>*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`|`Shorten a URL.`|
+|*urlshortener.*`short <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`urlshorten <url> [<ending>]`|`Shorten a URL.`|
 |*weather.*`weather [-imp] <location/IP...>`|`Get weather results.`|
-|*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`wiki <page...>`<br>*wikipedia.*`w <page...>`|`Get a definition from http://en.wikipedia.org/`|
+|*wikipedia.*`wiki <page...>`<br>*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`w <page...>`|`Get a definition from http://en.wikipedia.org/`|
 |`xor`|`not <eq <not $#> <not $#>>`|
