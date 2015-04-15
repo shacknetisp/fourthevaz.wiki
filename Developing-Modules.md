@@ -19,6 +19,7 @@ See the [[API]] for information about the arguments.
 |output|(<fp:FullParse>, <target:str>, <message:str>)|Called upon a sent chat message.|
 |quit|(<fp:FullParse>, <channels:list>)|Called upon a QUIT message., <channels> is a list of channels the quitter was in.|
 |whois.done|(<server:Server>, <nick:str>, <whois:dict>)|Called upon a finished WHOIS query. <whois> is a [[whois]] dict.|
+|dcc.connected|(server:Server, <fp:FullParse>)|Called upon a dcc connection opening, fp contains a "fake" DCCCONNECT command: `:nick!~ident@host DCCCONNECT`|
 
 
 ## [configs.module.Module Documentation](http://shacknetisp.github.io/fourthevaz-documentation/fourthevaz.configs.module.Module-class.html)
