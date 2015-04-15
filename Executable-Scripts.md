@@ -7,4 +7,4 @@ Environment Variables:<br>
 |Name|Value|
 |----|----|
 |evaz_caller_nick|Nick of the caller.|
-|evaz_caler_ext|Is the caller calling from a relay? (0/1)|
+|evaz_caller_external|Is the caller calling from a relay? (0/1)|
