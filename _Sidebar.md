@@ -16,6 +16,7 @@
 * [[Server Configuration File]]
 
 ## Development
+* [[Executable Scripts]]
 * [[API]]
 * [[Developing Modules]]
 * [[Importing Modules]]
