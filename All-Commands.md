@@ -5,12 +5,18 @@
 |*aliases.*`get [<alias>]`|`Get a list of aliases or the content of a specific alias.`|
 |*aliases.*`set <scope> <alias> <content...>`|`Set aliases.`|
 |*bf.*`bf [-input] <code/input...>`|`Execute Brainf**k.`|
+|*calc.*`calc [-{truth/int}] <expr...>`|`Calculate an expression (Python Syntax).`|
+|*calc.*`dice [<form>]`|`Roll dice.`|
+|*calc.*`eq <a> <b>`|`Return if <a> == <b>.`|
+|*calc.*`gt <a> <b>`|`Return if <a> > <b>.`|
+|*calc.*`lt <a> <b>`|`Return if <a> < <b>.`|
 |*channels.*`join <channel>`|`Join channel.`|
 |*channels.*`part [<channel>]`|`Part channel.`|
+|*chatbot.*`talk [-fix] [-count] <args...>`<br>*chatbot.*`c [-fix] [-count] <args...>`<br>*chatbot.*`chatbot [-fix] [-count] <args...>`|`Talk to the bot.`|
 |*conversions.*`convert <amount> <from> <to>`|`Convert units.`|
 |*conversions.*`money <amount> <from> <to>`|`Convert currency.`|
-|*define.*`define <words...>`<br>*define.*`d <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
-|*define.*`ud <words...>`<br>*define.*`urbandictionary <words...>`|`Get a dictionary definitionfrom http://urbandictionary.com`|
+|*define.*`d <words...>`<br>*define.*`define <words...>`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
+|*define.*`urbandictionary <words...>`<br>*define.*`ud <words...>`|`Get a dictionary definitionfrom http://urbandictionary.com`|
 |*echo.*`absorb <return> <text...>`|`Absorb text.`|
 |*echo.*`bold <text...>`|`Echo bold text.`|
 |*echo.*`color <color> <text...>`|`Echo colored text.`|
@@ -24,12 +30,15 @@
 |*evazlang.*`if <value> <then> <else>`|`If <value> then <then> else <else>.`|
 |*evazlang.*`not <a>`|`Return not <a>`|
 |*evazlang.*`or <a> <b>`|`Return if <a> or <b>`|
-|*evazlang.*`wc <words...>`<br>*evazlang.*`wordcount <words...>`|`Get a count of words.`|
+|*evazlang.*`wordcount <words...>`<br>*evazlang.*`wc <words...>`|`Get a count of words.`|
 |*faq.*`add <faq...>`|`Add a faq to the database.`|
 |*faq.*`faq [-add] [-remove] [-force] [<faq...>]`|`Get a single faq.`|
 |*faq.*`faqtopics `|`View faq topics.`|
 |*faq.*`remove [-force] [<faq...>]`|`Remove a faq.`|
+|`flipcoin`|`if <calc -truth randrange(0, 2)> "echo <*if <eq <if <gt <wc $*> 0> 'echo $*' 'echo 0'> 1> 'echo True' 'echo Heads'>" "echo <*if <eq <if <gt <wc $*> 0> 'echo $*' 'echo 0'> 1> 'echo False' 'echo Tails'>"`|
 |*fortune.*`fortune `|`Use the fortune program.`|
+|*geoip.*`geoip <ip> [<lookup>]`|`Get IP Information.`|
+|`geoipnick`|`geoip <whois $# host> $*`|
 |`give`|`echo $#: <*$*>`|
 |*google.*`g [-{num,n}=<number>] <page...>`<br>*google.*`google [-{num,n}=<number>] <page...>`|`Get Google results.`|
 |*help.*`help <command> [<option>]`|`Display help for a command.`|
@@ -39,7 +48,7 @@
 |*info.*`source `|`Get link to source.`|
 |*info.*`version `|`Get version info.`|
 |*ircusers.*`authme `|`Force a WHOIS on yourself.`|
-|*ircusers.*`lastseen [-chat] <nick>`<br>*ircusers.*`lastactive [-chat] <nick>`|`Find when the nick was last active.`|
+|*ircusers.*`lastactive [-chat] <nick>`<br>*ircusers.*`lastseen [-chat] <nick>`|`Find when the nick was last active.`|
 |*ircusers.*`names [<channel>]`|`Get NAMES information.`|
 |*ircusers.*`whois <user> [<info>]`|`Get WHOIS information.`|
 |*jokes.*`add <joke...>`|`Add a joke to the database.`|
@@ -51,7 +60,7 @@
 |*list.*`aliases `|`Display all aliases.`|
 |*list.*`commands `|`Display all commands.`|
 |*list.*`list [<modules>]`|`Display a command/module list..`|
-|*messaging.*`tell <nick> <message...>`|`Give <nick> <message> when <nick> is online. (No shlex.)`|
+|*messaging.*`tell <nick> <message...>`|`Give <nick> <message> when <nick> is online.`|
 |*moderator.*`ban <nick>`|`Ban a nick from the channel.`|
 |*moderator.*`enablemoderator <enable?> [<channel>]`|`Enable moderator in a channel.`|
 |*moderator.*`kick <nick> [<msg>]`|`Kick a nick from the channel.`|
@@ -66,13 +75,23 @@
 |*quotes.*`quote [-add] [-remove] [-force] [<quote...>]`|`Get a random quote.`|
 |*quotes.*`quotetopics `|`View quote topics.`|
 |*quotes.*`remove [-force] [<quote...>]`|`Remove a quote.`|
+|`randint`|`calc randrange($1, $2)~~0~~100`|
+|`random`|`calc uniform($1, $2)~~0~~100`|
 |*redeclipse.*`addreserver <nick> <address>`|`Add a nick to the servers list.`|
 |*redeclipse.*`listreservers `|`Show server list.`|
 |*redeclipse.*`removereserver <nick>`|`Removes a nick from the servers list.`|
 |*redeclipse.*`reusage [-find] <name...>`|`Read the latest Red Eclipse usage.cfg`|
+|*redflare.*`enableredflare <enable?> [<channel>]`|`Enable redflare in a channel.`|
+|*redflare.*`redflare <url> [-stats] [-lastseen] [-noservers] [-servers] [-{playerstats/serverstats}] [<search...>]`|`Search players on a RedFlare.`|
+|*redflare.*`redflares [-add] [-remove] <url...>`|`Manage redflares to get statistics from.`|
 |*reloader.*`reinit `|`Reload all possible files.`|
 |*reloader.*`reload <modules>`|`Reload a comma seperated list of modules.`|
 |*reloader.*`reloadall `|`Reload all possible modules.`|
+|*rights.*`delrights <user> <rights...>`<br>*rights.*`removerights <user> <rights...>`|`Delete user rights.`|
+|*rights.*`getrights [<user>]`|`Get user rights.`|
+|*rights.*`getusers <search>`|`Get a list of users matching a "regex".`|
+|*rights.*`listrights `|`Get a list of all rights.`|
+|*rights.*`setrights <user> <rights...>`<br>*rights.*`addrights <user> <rights...>`|`Add user rights.`|
 |*sayings.*`add <saying...>`|`Add a saying to the database.`|
 |*sayings.*`remove [-force] [<saying...>]`|`Remove a saying.`|
 |*sayings.*`saying [-add] [-remove] [-force] [<saying...>]`|`Get a random saying.`|
@@ -80,13 +99,14 @@
 |*suggest.*`setsuggestkey [<key>]`|`Set the API Key for suggest.`|
 |*suggest.*`suggest [-results=<number>] <things you like...>`|`A command to get recommendations from tastekid.com`|
 |*time.*`findzone [<search>]`|`Get a list of timezones.`|
-|*time.*`gettime <zone/ip> [<utc>]`<br>*time.*`time <zone/ip> [<utc>]`|`Get time.`|
+|*time.*`time <zone/ip> [<utc>]`<br>*time.*`gettime <zone/ip> [<utc>]`|`Get time.`|
 |*tips.*`add <tip...>`|`Add a tip to the database.`|
 |*tips.*`remove [-force] [<tip...>]`|`Remove a tip.`|
 |*tips.*`tip [-add] [-remove] [-force] [<tip...>]`|`Get a random tip.`|
 |*tips.*`tiptopics `|`View tip topics.`|
-|*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`short <url> [<ending>]`<br>*urlshortener.*`urlshorten <url> [<ending>]`|`Shorten a URL.`|
+|*translate.*`translate [-from=<language>] [-to=<language>] <words...>`|`Get translations.`|
+|*urlshortener.*`vgd <url> [<ending>]`<br>*urlshortener.*`shorten <url> [<ending>]`<br>*urlshortener.*`urlshorten <url> [<ending>]`<br>*urlshortener.*`short <url> [<ending>]`|`Shorten a URL.`|
 |*weather.*`weather [-imp] <location/IP...>`|`Get weather results.`|
 |`whoami`|`if ${caller_external} "echo You are not calling from IRC." "whois ${caller_nick}"`|
-|*wikipedia.*`w <page...>`<br>*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`wiki <page...>`|`Get a definition from http://en.wikipedia.org/`|
+|*wikipedia.*`wiki <page...>`<br>*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`w <page...>`|`Get a definition from http://en.wikipedia.org/`|
 |`xor`|`not <eq <not $#> <not $#>>`|
