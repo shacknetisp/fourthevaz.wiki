@@ -1,3 +1,5 @@
+These commands are from *core*, *default*, and *redeclipse*.
+
 |Name|Help|
 |----|----|
 |*aliases.*`alias [-set] [-delete] [<args...>]`|`Convenience function, defaults to aliases.get.`|
