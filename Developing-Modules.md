@@ -22,6 +22,7 @@ See the [[API]] for information about the arguments.
 |dcc.connected|(<server:Server>, <fp:FullParse>)|Called upon a dcc connection opening, `fp` contains a "fake" DCCCONNECT command: `:nick!~ident@host DCCCONNECT`|
 |alias.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an aliases environment, environment is stored in `o`.|
 |ext.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an [[Executable Script|Executable Scripts]] environment, environment is stored in `o`.|
+|nicktrouble|`(<server:Server>)`|Called upon a **433** event.
 
 
 ## [configs.module.Module Documentation](http://shacknetisp.github.io/fourthevaz-documentation/fourthevaz.configs.module.Module-class.html)
