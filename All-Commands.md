@@ -1,4 +1,5 @@
 **Set: core**<br>
+
 |Name|Help|
 |----|----|
 |*aliases.*`alias [-set] [-delete] [<args...>]`|`Convenience function, defaults to aliases.get.`|
@@ -53,6 +54,7 @@
 |`whoami`|`if ${caller_external} "echo You are not calling from IRC." "whois ${caller_nick}"`|
 |`xor`|`not <eq <not $#> <not $#>>`|
 **Set: default**<br>
+
 |Name|Help|
 |----|----|
 |*bf.*`bf [-input] <code/input...>`|`Execute Brainf**k.`|
@@ -111,6 +113,7 @@
 |*weather.*`weather [-imp] <location/IP...>`|`Get weather results.`|
 |*wikipedia.*`wiki <page...>`<br>*wikipedia.*`wikipedia <page...>`<br>*wikipedia.*`w <page...>`|`Get a definition from http://en.wikipedia.org/`|
 **Set: redeclipse**<br>
+
 |Name|Help|
 |----|----|
 |*redeclipse.*`addreserver <nick> <address>`|`Add a nick to the servers list.`|

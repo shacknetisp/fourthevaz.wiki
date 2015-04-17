@@ -1,4 +1,5 @@
 **Set: core**<br>
+
 |Name|Help|
 |----|----|
 |aliases|`Manage aliases.`|
@@ -23,6 +24,7 @@
 |serverdbsave|`Save the server databases.`|
 |statusout|`Write status output.`|
 **Set: default**<br>
+
 |Name|Help|
 |----|----|
 |bf|`Execute Brainf**k.`|
@@ -50,6 +52,7 @@
 |weather|`Get weather from http://openweathermap.org.`|
 |wikipedia|`Get wikipedia definitions.`|
 **Set: redeclipse**<br>
+
 |Name|Help|
 |----|----|
 |redeclipse|`Parse commands from Red Eclipse (http://redeclipse.net) servers.`|
