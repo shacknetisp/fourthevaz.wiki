@@ -1,4 +1,4 @@
-An example module can be found at examples/module.py<br>
+An example module can be found at <https://github.com/shacknetisp/fourthevaz/blob/master/examples/module.py><br>
 
 * [[API]]
 * [[Module Directories]]
