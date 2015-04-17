@@ -1,4 +1,4 @@
-These commands are from *core*, *default*, and *redeclipse*.
+These modules are from *core* and *default*.
 
 |Name|Help|
 |----|----|
