@@ -1,5 +1,3 @@
-These modules are from *core* and *default*.
-
 |Name|Help|
 |----|----|
 |aliases|`Manage aliases.`|

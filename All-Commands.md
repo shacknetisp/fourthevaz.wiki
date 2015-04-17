@@ -1,5 +1,3 @@
-These commands are from *core* and *default*.
-
 |Name|Help|
 |----|----|
 |*aliases.*`alias [-set] [-delete] [<args...>]`|`Convenience function, defaults to aliases.get.`|
