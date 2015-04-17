@@ -1,3 +1,5 @@
+These commands are from *core*, *default*, and *redeclipse*.
+
 |Name|Help|
 |----|----|
 |aliases|`Manage aliases.`|
