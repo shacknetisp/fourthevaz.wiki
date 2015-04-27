@@ -1,7 +1,7 @@
 **Set: core**<br>
 
 |Name & Parameters|Help|
-|----||----|
+|----|----|
 |`aliases.alias[-set] [-delete] [<args...>]`|`Convenience function, defaults to aliases.get.`|
 |`aliases.delete<alias>`|`Delete an alias.`|
 |`aliases.get[<alias>]`|`Get a list of aliases or the content of a specific alias.`|
@@ -52,7 +52,7 @@
 **Set: default**<br>
 
 |Name & Parameters|Help|
-|----||----|
+|----|----|
 |`bf.bf[-input] <code/input...>`|`Execute Brainf**k.`|
 |`calc.calc[-{truth/int}] <expr...>`|`Calculate an expression (Python Syntax).`|
 |`calc.dice[<form>]`|`Roll dice.`|
@@ -107,7 +107,7 @@
 **Set: redeclipse**<br>
 
 |Name & Parameters|Help|
-|----||----|
+|----|----|
 |`redeclipse.addreserver<nick> <address>`|`Add a nick to the servers list.`|
 |`redeclipse.listreservers`|`Show server list.`|
 |`redeclipse.removereserver<nick>`|`Removes a nick from the servers list.`|
