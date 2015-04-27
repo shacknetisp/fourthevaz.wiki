@@ -2,63 +2,63 @@
 
 |Name|Help|
 |----|----|
-|`api`|`Access various bot functions from a json API.`|
-|`log`|`Log messages.`|
-|`info`|`Get bot info and provide various CTCP functions.`|
-|`ping`|`Reply to PING messages from the IRC server.`|
-|`statusout`|`Write status output.`|
-|`list`|`Display command lists.`|
-|`rights`|`Manage user rights.`|
-|`dcc`|`Transmit and receive DCC communications.`|
-|`modop`|`Operate on modules.`|
-|`help`|`Display help.`|
-|`reloader`|`Reload various parts of the bot.`|
-|`echo`|`Echo text and provide various text functions.`|
-|`nickserv`|`Authenticate with NickServ.`|
 |`aliases`|`Manage aliases.`|
+|`api`|`Access various bot functions from a json API.`|
 |`channels`|`Join and part channels.`|
-|`kicked`|`Rejoin a channel when kicked.`|
-|`nicktrouble`|`Handle when the nick is taken.`|
-|`serverdbsave`|`Save the server databases.`|
-|`ircusers`|`Handle the User Lists.`|
-|`more`|`View more messages.`|
 |`commands`|`Call the command system.`|
+|`dcc`|`Transmit and receive DCC communications.`|
+|`echo`|`Echo text and provide various text functions.`|
 |`evazlang`|`Various string and parser functions.`|
+|`help`|`Display help.`|
+|`info`|`Get bot info and provide various CTCP functions.`|
+|`ircusers`|`Handle the User Lists.`|
+|`kicked`|`Rejoin a channel when kicked.`|
+|`list`|`Display command lists.`|
+|`log`|`Log messages.`|
+|`modop`|`Operate on modules.`|
+|`more`|`View more messages.`|
+|`nickserv`|`Authenticate with NickServ.`|
+|`nicktrouble`|`Handle when the nick is taken.`|
+|`ping`|`Reply to PING messages from the IRC server.`|
+|`reloader`|`Reload various parts of the bot.`|
+|`rights`|`Manage user rights.`|
+|`serverdbsave`|`Save the server databases.`|
+|`statusout`|`Write status output.`|
 
 **Set: default**<br>
 
 |Name|Help|
 |----|----|
-|`fortune`|`Use the fortune program.`|
-|`moderator`|`Moderate channels.`|
-|`messaging`|`Message system.`|
-|`time`|`Get time in various timezones.`|
-|`wikipedia`|`Get wikipedia definitions.`|
-|`redflare`|`Get server information from Redflare instances.`|
-|`translate`|`Get translations.`|
-|`tips`|`Store and retrieve tips.`|
-|`quotes`|`Store and retrieve quotes.`|
-|`google`|`Get google results.`|
-|`faq`|`Store and retrieve faq.`|
 |`bf`|`Execute Brainf**k.`|
-|`sayings`|`Store and retrieve sayings.`|
-|`textreplies`|`"Spurious use of IRC leads to more spuriousness."`|
-|`define`|`Get dictionary definitions.`|
-|`conversions`|`Convert between units.`|
-|`chatbot`|`Talk with the chatbot.`|
 |`calc`|`Calculate Mathematical Expressions.`|
+|`chatbot`|`Talk with the chatbot.`|
+|`conversions`|`Convert between units.`|
+|`define`|`Get dictionary definitions.`|
+|`faq`|`Store and retrieve faq.`|
+|`fortune`|`Use the fortune program.`|
+|`geoip`|`Get IP information.`|
+|`google`|`Get google results.`|
+|`jokes`|`Store and retrieve jokes.`|
+|`linkparser`|`Preform operations on links.`|
+|`messaging`|`Message system.`|
+|`moderator`|`Moderate channels.`|
+|`quotes`|`Store and retrieve quotes.`|
+|`redflare`|`Get server information from Redflare instances.`|
+|`sayings`|`Store and retrieve sayings.`|
+|`suggest`|`Get media recommendations from TasteKid (tastekid.com)`|
+|`textreplies`|`"Spurious use of IRC leads to more spuriousness."`|
+|`time`|`Get time in various timezones.`|
+|`tips`|`Store and retrieve tips.`|
+|`translate`|`Get translations.`|
 |`urlshortener`|`Use http://v.gd to shorten URLs.`|
 |`weather`|`Get weather from http://openweathermap.org.`|
-|`linkparser`|`Preform operations on links.`|
-|`suggest`|`Get media recommendations from TasteKid (tastekid.com)`|
-|`jokes`|`Store and retrieve jokes.`|
-|`geoip`|`Get IP information.`|
+|`wikipedia`|`Get wikipedia definitions.`|
 
 **Set: redeclipse**<br>
 
 |Name|Help|
 |----|----|
-|`revers`|`Get RE version distribution.`|
-|`reusage`|`Work with the Red Eclipse usage.cfg file.`|
 |`redeclipse`|`Parse commands from Red Eclipse (http://redeclipse.net) servers.`|
+|`reusage`|`Work with the Red Eclipse usage.cfg file.`|
+|`revers`|`Get RE version distribution.`|
 
