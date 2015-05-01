@@ -29,7 +29,7 @@
 |`info.source `|`Get link to source.`|
 |`info.version `|`Get version info.`|
 |`ircusers.authme `|`Force a WHOIS on yourself.`|
-|`ircusers.lastseen [-chat] <nick>`<br>`ircusers.lastactive`|`Find when the nick was last active.`|
+|`ircusers.lastactive [-chat] <nick>`<br>`ircusers.lastseen`|`Find when the nick was last active.`|
 |`ircusers.names [<channel>]`|`Get NAMES information.`|
 |`ircusers.whois <user> [<info>]`|`Get WHOIS information.`|
 |`list.aliases `|`Display all aliases.`|
@@ -44,10 +44,10 @@
 |`reloader.reload <modules>`|`Reload a comma seperated list of modules.`|
 |`reloader.reloadall `|`Reload all possible modules.`|
 |`rights.addrights <user> <rights...>`<br>`rights.setrights`|`Add user rights.`|
+|`rights.delrights <user> <rights...>`<br>`rights.removerights`|`Delete user rights.`|
 |`rights.getrights [-base] [<user>] [<rights>]`|`Get user rights.`|
 |`rights.getusers <search>`|`Get a list of users matching a "regex".`|
 |`rights.listrights `|`Get a list of all rights.`|
-|`rights.removerights <user> <rights...>`<br>`rights.delrights`|`Delete user rights.`|
 
 **Set: default**<br>
 
@@ -59,18 +59,18 @@
 |`calc.eq <a> <b>`|`Return if <a> == <b>.`|
 |`calc.gt <a> <b>`|`Return if <a> > <b>.`|
 |`calc.lt <a> <b>`|`Return if <a> < <b>.`|
-|`chatbot.chatbot <text...>`<br>`chatbot.c`<br>`chatbot.talk`|`Talk to the bot`|
+|`chatbot.chatbot <text...>`<br>`chatbot.talk`<br>`chatbot.c`|`Talk to the bot`|
 |`conversions.convert <amount> <from> <to>`|`Convert units.`|
 |`conversions.money <amount> <from> <to>`|`Convert currency.`|
-|`define.d <words...>`<br>`define.define`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
-|`define.ud <words...>`<br>`define.urbandictionary`|`Get a dictionary definitionfrom http://urbandictionary.com`|
+|`define.define <words...>`<br>`define.d`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
+|`define.urbandictionary <words...>`<br>`define.ud`|`Get a dictionary definitionfrom http://urbandictionary.com`|
 |`faq.add <faq...>`|`Add a faq to the database.`|
 |`faq.faq [-add] [-remove] [-force] [<faq...>]`|`Get a single faq.`|
 |`faq.faqtopics `|`View faq topics.`|
 |`faq.remove [-force] [<faq...>]`|`Remove a faq.`|
 |`fortune.fortune `|`Use the fortune program.`|
 |`geoip.geoip <ip> [<lookup>]`|`Get IP Information.`|
-|`google.google [-{num,n}=<number>] <page...>`<br>`google.g`|`Get Google results.`|
+|`google.g [-{num,n}=<number>] <page...>`<br>`google.google`|`Get Google results.`|
 |`jokes.add <joke...>`|`Add a joke to the database.`|
 |`jokes.jokes [-target=<name>] [-target=<name>] [-add] [-remove] [-force] [<joke...>]`<br>`jokes.joke`|`Get a random joke.`|
 |`jokes.joketopics `|`View joke topics.`|
@@ -89,7 +89,7 @@
 |`redflare.redflares [-add] [-remove] <url...>`|`Manage redflares to get statistics from.`|
 |`sayings.add <saying...>`|`Add a saying to the database.`|
 |`sayings.remove [-force] [<saying...>]`|`Remove a saying.`|
-|`sayings.saying [-add] [-remove] [-force] [<saying...>]`<br>`sayings.sayings`|`Get a random saying.`|
+|`sayings.sayings [-add] [-remove] [-force] [<saying...>]`<br>`sayings.saying`|`Get a random saying.`|
 |`sayings.sayingtopics `|`View saying topics.`|
 |`suggest.setsuggestkey [<key>]`|`Set the API Key for suggest.`|
 |`suggest.suggest [-results=<number>] <things you like...>`|`A command to get recommendations from tastekid.com`|
@@ -100,7 +100,7 @@
 |`tips.tip [-add] [-remove] [-force] [<tip...>]`<br>`tips.tips`|`Get a random tip.`|
 |`tips.tiptopics `|`View tip topics.`|
 |`translate.translate [-from=<language>] [-to=<language>] <words...>`|`Get translations.`|
-|`urlshortener.urlshorten <url> [<ending>]`<br>`urlshortener.vgd`<br>`urlshortener.short`<br>`urlshortener.shorten`|`Shorten a URL.`|
+|`urlshortener.shorten <url> [<ending>]`<br>`urlshortener.short`<br>`urlshortener.vgd`<br>`urlshortener.urlshorten`|`Shorten a URL.`|
 |`weather.weather [-imp] <location/IP...>`|`Get weather results.`|
 |`wikipedia.w <page...>`<br>`wikipedia.wikipedia`<br>`wikipedia.wiki`|`Get a definition from http://en.wikipedia.org/`|
 
