@@ -4,7 +4,7 @@ An example module can be found at <https://github.com/shacknetisp/fourthevaz/blo
 * [[Module Directories]]
 * [[Importing Modules]]
 
-## Base Hooks
+## Base Hooks (for the *irc* server type.)
 See the [[API]] for information about the arguments.
 
 |Name|Args (name:type)|Information|
@@ -23,6 +23,7 @@ See the [[API]] for information about the arguments.
 |alias.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an aliases environment, environment is stored in `o`.|
 |ext.prepare|`(<fp:FullParse>, <o:dict>)`|Called to prepare an [[Executable Script|Executable Scripts]] environment, environment is stored in `o`.|
 |nicktrouble|`(<server:Server>)`|Called upon a **433** event.
+|apiaction|`(<ret:dict>, <server:Server>, <q:dict>, <environ:dict>, <action:str>)`|Called upon a [[JSON API]] request.|
 
 
 ## [configs.module.Module Documentation](http://shacknetisp.github.io/fourthevaz-documentation/fourthevaz.configs.module.Module-class.html)
