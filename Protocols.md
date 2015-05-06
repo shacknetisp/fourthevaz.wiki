@@ -7,4 +7,4 @@ To add a new protocol:<br>
 * Add `server.py`, which contains the module-protocol interface.
 * Add `fullparse.py`, which contains the context for module calls.
 * Modules that require protocol-specific functions must be moved to `<moduledirectory>/<protocol>`
-* Modules that have different functions depending on protocol need your protocol added to them.
+* Modules that have different functions depending on protocol (such as `core/api`) need your protocol added to them.
