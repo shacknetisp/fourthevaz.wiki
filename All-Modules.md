@@ -32,8 +32,6 @@
 |`bf`|`Execute Brainf**k.`|
 |`calc`|`Calculate Mathematical Expressions.`|
 |`chatbot`|`Talk with the chatbot.`|
-|`conversions`|`Convert between units.`|
-|`define`|`Get dictionary definitions.`|
 |`faq`|`Store and retrieve faq.`|
 |`fortune`|`Use the fortune program.`|
 |`geoip`|`Get IP information.`|
@@ -52,7 +50,6 @@
 |`translate`|`Get translations.`|
 |`urlshortener`|`Use http://v.gd to shorten URLs.`|
 |`weather`|`Get weather from http://openweathermap.org.`|
-|`wikipedia`|`Get wikipedia definitions.`|
 
 **Set: redeclipse**<br>
 

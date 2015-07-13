@@ -6,7 +6,7 @@
 |`aliases.delete <alias>`|`Delete an alias.`|
 |`aliases.get [<alias>]`|`Get a list of aliases or the content of a specific alias.`|
 |`aliases.set <scope> <alias> <content...>`|`Set aliases.`|
-|`channels.join <channel>`|`Join channel.`|
+|`channels.hop <channel>`<br>`channels.join`|`Hop or Join channel.`|
 |`channels.part [<channel>]`|`Part channel.`|
 |`echo.absorb <return> <text...>`|`Absorb text.`|
 |`echo.bold <text...>`|`Echo bold text.`|
@@ -24,6 +24,7 @@
 |`evazlang.wc <words...>`<br>`evazlang.wordcount`|`Get a count of words.`|
 |`help.help <command> [<option>]`|`Display help for a command.`|
 |`help.modhelp <module>`|`Display help for a module.`|
+|`info.docs `<br>`info.documentation`|`Get link to the documentation`|
 |`info.gitver [-nolink]`|`Git version.`|
 |`info.setuserinfo [<text...>]`|`Set the reply to CTCP USERINFO.`|
 |`info.source `|`Get link to source.`|
@@ -43,11 +44,11 @@
 |`reloader.reinit `|`Reload all possible files.`|
 |`reloader.reload <modules>`|`Reload a comma seperated list of modules.`|
 |`reloader.reloadall `|`Reload all possible modules.`|
-|`rights.addrights <user> <rights...>`<br>`rights.setrights`|`Add user rights.`|
+|`rights.delrights <user> <rights...>`<br>`rights.removerights`|`Delete user rights.`|
 |`rights.getrights [-base] [<user>] [<rights>]`|`Get user rights.`|
 |`rights.getusers <search>`|`Get a list of users matching a "regex".`|
 |`rights.listrights `|`Get a list of all rights.`|
-|`rights.removerights <user> <rights...>`<br>`rights.delrights`|`Delete user rights.`|
+|`rights.setrights <user> <rights...>`<br>`rights.addrights`|`Add user rights.`|
 
 **Set: default**<br>
 
@@ -59,20 +60,16 @@
 |`calc.eq <a> <b>`|`Return if <a> == <b>.`|
 |`calc.gt <a> <b>`|`Return if <a> > <b>.`|
 |`calc.lt <a> <b>`|`Return if <a> < <b>.`|
-|`chatbot.talk <text...>`<br>`chatbot.chatbot`<br>`chatbot.c`|`Talk to the bot`|
-|`conversions.convert <amount> <from> <to>`|`Convert units.`|
-|`conversions.money <amount> <from> <to>`|`Convert currency.`|
-|`define.define <words...>`<br>`define.d`|`Get a dictionary definition from http://www.onelook.com and http://www.ibiblio.org/`|
-|`define.ud <words...>`<br>`define.urbandictionary`|`Get a dictionary definitionfrom http://urbandictionary.com`|
+|`chatbot.chatbot <text...>`<br>`chatbot.talk`<br>`chatbot.c`|`Talk to the bot`|
 |`faq.add <faq...>`|`Add a faq to the database.`|
 |`faq.faq [-add] [-remove] [-force] [<faq...>]`|`Get a single faq.`|
 |`faq.faqtopics `|`View faq topics.`|
 |`faq.remove [-force] [<faq...>]`|`Remove a faq.`|
 |`fortune.fortune `|`Use the fortune program.`|
 |`geoip.geoip <ip> [<lookup>]`|`Get IP Information.`|
-|`google.g [-{num,n}=<number>] <page...>`<br>`google.google`|`Get Google results.`|
+|`google.google [-{num,n}=<number>] <page...>`<br>`google.g`|`Get Google results.`|
 |`jokes.add <joke...>`|`Add a joke to the database.`|
-|`jokes.jokes [-target=<name>] [-target=<name>] [-add] [-remove] [-force] [<joke...>]`<br>`jokes.joke`|`Get a random joke.`|
+|`jokes.joke [-target=<name>] [-target=<name>] [-add] [-remove] [-force] [<joke...>]`<br>`jokes.jokes`|`Get a random joke.`|
 |`jokes.joketopics `|`View joke topics.`|
 |`jokes.remove [-force] [<joke...>]`|`Remove a joke.`|
 |`linkparser.title [<url>]`|`Get the title of a URL.`|
@@ -81,7 +78,7 @@
 |`moderator.enablemoderator <enable?> [<channel>]`|`Enable moderator in a channel.`|
 |`moderator.kick <nick> [<msg>]`|`Kick a nick from the channel.`|
 |`quotes.add <quote...>`|`Add a quote to the database.`|
-|`quotes.quotes [-add] [-remove] [-force] [<quote...>]`<br>`quotes.quote`|`Get a random quote.`|
+|`quotes.quote [-add] [-remove] [-force] [<quote...>]`<br>`quotes.quotes`|`Get a random quote.`|
 |`quotes.quotetopics `|`View quote topics.`|
 |`quotes.remove [-force] [<quote...>]`|`Remove a quote.`|
 |`redflare.enableredflare <enable?> [<channel>]`|`Enable redflare in a channel.`|
@@ -94,15 +91,14 @@
 |`suggest.setsuggestkey [<key>]`|`Set the API Key for suggest.`|
 |`suggest.suggest [-results=<number>] <things you like...>`|`A command to get recommendations from tastekid.com`|
 |`time.findzone [<search>]`|`Get a list of timezones.`|
-|`time.time <zone/ip> [<utc>]`<br>`time.gettime`|`Get time.`|
+|`time.gettime <zone/ip> [<utc>]`<br>`time.time`|`Get time.`|
 |`tips.add <tip...>`|`Add a tip to the database.`|
 |`tips.remove [-force] [<tip...>]`|`Remove a tip.`|
 |`tips.tips [-add] [-remove] [-force] [<tip...>]`<br>`tips.tip`|`Get a random tip.`|
 |`tips.tiptopics `|`View tip topics.`|
 |`translate.translate [-from=<language>] [-to=<language>] <words...>`|`Get translations.`|
-|`urlshortener.vgd <url> [<ending>]`<br>`urlshortener.shorten`<br>`urlshortener.urlshorten`<br>`urlshortener.short`|`Shorten a URL.`|
+|`urlshortener.short <url> [<ending>]`<br>`urlshortener.vgd`<br>`urlshortener.shorten`<br>`urlshortener.urlshorten`|`Shorten a URL.`|
 |`weather.weather [-imp] <location/IP...>`|`Get weather results.`|
-|`wikipedia.wiki <page...>`<br>`wikipedia.wikipedia`<br>`wikipedia.w`|`Get a definition from http://en.wikipedia.org/`|
 
 **Set: redeclipse**<br>
 
